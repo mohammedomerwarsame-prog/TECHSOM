@@ -89,7 +89,7 @@ nav a:hover{background:var(--navy);color:#fff}
 .chips-hero{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px auto 0;max-width:820px}
 .chips-hero span{padding:8px 16px;border-radius:999px;background:rgba(11,31,92,.08);color:var(--navy);font-size:15px;font-weight:600}
 .kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--navy);margin:0}
-h1.hero{font-size:clamp(40px,19vw,520px);margin:14px 0 6px;font-weight:800;line-height:.95;letter-spacing:.01em;white-space:nowrap;font-style:italic}
+h1.hero{font-size:clamp(40px,17vw,480px);margin:14px 0 6px;font-weight:800;line-height:.95;letter-spacing:.01em;white-space:nowrap;font-style:italic}
 h1.hero .c1{color:#1d4ed8}h1.hero .c2{color:#d6147a}h1.hero .c3{color:#fff;-webkit-text-stroke:.025em #0b1f5c;paint-order:stroke fill}
 .tag{font-size:22px;font-weight:600;color:var(--mag);margin:0 0 26px}
 .muted{color:var(--muted)}
@@ -217,7 +217,7 @@ def index_page():
 <section class="cover">
   <div class="wrap">
     <p class="kicker">Website-ka Shirkadda</p>
-    <h1 class="hero"><span class="c1">T</span><span class="c1">E</span><span class="c1">C</span><span class="c2">H</span><span class="c2">S</span><span class="c3">O</span><span class="c3">M</span></h1>
+    <h1 class="hero"><span style="color:#1d4ed8">T</span><span style="color:#1d4ed8">E</span><span style="color:#1d4ed8">C</span><span style="color:#d6147a">H</span><span style="color:#d6147a">S</span><span style="color:#ffffff;-webkit-text-stroke:.025em #0b1f5c;paint-order:stroke fill">O</span><span style="color:#ffffff;-webkit-text-stroke:.025em #0b1f5c;paint-order:stroke fill">M</span></h1>
     <p class="tag">Drive Innovation Forward</p>
     <p class="lead" style="margin:0 auto">TECHSOM waxay xal u keentaa dhibaatooyinka tiknoolajiyadeed ee deegaanada Soomaaliyeed.</p>
     <div class="chips-hero">{chips}</div>
