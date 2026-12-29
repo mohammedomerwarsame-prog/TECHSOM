@@ -82,10 +82,17 @@ nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:cent
 nav a{display:inline-block;padding:9px 20px;border-radius:999px;background:#fff;border:1.5px solid var(--navy);color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
 nav a.on{background:var(--navy);color:#fff}
 nav a:hover{background:var(--navy);color:#fff}
-.cover{background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),url(img/cover_bg.jpg) center/cover no-repeat #fff;text-align:center;padding:100px 0}
+.cover{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:radial-gradient(circle at 15% 20%,rgba(214,20,122,.35),transparent 42%),radial-gradient(circle at 85% 85%,rgba(29,78,216,.6),transparent 48%),linear-gradient(135deg,#06133b 0%,#0b1f5c 55%,#14308a 100%);padding:90px 0}
+.cover .kicker{color:#ffd1e6}
+.hero-logo{width:150px;height:auto;background:#fff;border-radius:26px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.3);margin:0 auto 26px;display:block}
+.chips-hero{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px auto 0;max-width:820px}
+.chips-hero span{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);font-size:15px;font-weight:600}
+.cover .btn{background:#fff;color:var(--navy)}
+.cover .btn2{background:transparent;color:#fff;border-color:#fff}
+.cover .btn2:hover{background:rgba(255,255,255,.12)}
 .kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--navy);margin:0}
-h1.hero{font-size:clamp(48px,9vw,76px);margin:18px 0 10px;font-weight:800;color:var(--navy);line-height:1.05}
-.tag{font-size:22px;font-weight:600;color:var(--mag);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px;margin:0 0 22px}
+h1.hero{font-size:clamp(56px,10vw,96px);margin:14px 0 6px;font-weight:800;color:#fff;line-height:1;letter-spacing:.02em}
+.tag{font-size:22px;font-weight:600;color:#ff8cc6;margin:0 0 26px}
 .muted{color:var(--muted)}
 .lead{max-width:640px;margin:0 auto 26px;font-size:18px}
 .svc-list{display:block;margin-top:10px;line-height:1.9}
@@ -200,26 +207,26 @@ def service_card(s, link=True):
 
 
 def index_page():
-    names = " · ".join(f"<strong>{esc(s['title'])}</strong>" for s in SERVICES)
+    chips = "".join(f"<span>{esc(s['title'])}</span>" for s in SERVICES)
     teasers = "".join(service_card(s) for s in SERVICES[:6])
     stats = [("100+", "macmiil"), ("9", "adeeg"), ("6", "magaalo"), ("5", "xubnood")]
     stat_html = "".join(f'<div class="card stat"><b>{n}</b><span class="muted">{t}</span></div>' for n, t in stats)
     body = f"""
 <section class="cover">
   <div class="wrap">
+    <img class="hero-logo" src="img/logo.png" alt="TECHSOM">
     <p class="kicker">Website-ka Shirkadda</p>
     <h1 class="hero">TECHSOM</h1>
     <p class="tag">Drive Innovation Forward</p>
-    <p class="muted lead">TECHSOM waxay xal u keentaa dhibaatooyinka tiknoolajiyadeed ee deegaanada Soomaaliyeed.
-      <span class="svc-list">{names}</span>
-      <span class="slogan">TECHSOM ugu kaalay hufnaan, xal iyo adeeg hufan oo tiknoolajiyadeed.</span>
-    </p>
+    <p class="lead" style="color:#d6def5;margin:0 auto">TECHSOM waxay xal u keentaa dhibaatooyinka tiknoolajiyadeed ee deegaanada Soomaaliyeed.</p>
+    <div class="chips-hero">{chips}</div>
+    <p class="slogan" style="color:#fff;font-size:20px;margin:24px 0 0;font-weight:700">TECHSOM ugu kaalay hufnaan, xal iyo adeeg hufan oo tiknoolajiyadeed.</p>
     <div class="btns">
       <a class="btn" href="services.html">Adeegyadeena</a>
       <a class="btn2" href="contact.html">Nala soo xidhiidh</a>
       <a class="btn" href="#" data-download-link="pending">Download</a>
     </div>
-    <p class="muted stamp">Furitaanka: <strong>2 Diseembar 2026</strong> · Jigjiga</p>
+    <p class="stamp" style="color:#d6def5">Furitaanka: <strong style="color:#fff">2 Diseembar 2026</strong> · Jigjiga</p>
   </div>
 </section>
 <section style="padding:30px 0">
