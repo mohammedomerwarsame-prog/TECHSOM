@@ -217,7 +217,7 @@ def index_page():
 <section class="cover">
   <div class="wrap">
     <p class="kicker">Website-ka Shirkadda</p>
-    <h1 class="hero"><span class="c1">T</span><span class="c2">E</span><span class="c3">C</span><span class="c1">H</span><span class="c2">S</span><span class="c3">O</span><span class="c1">M</span></h1>
+    <h1 class="hero"><span class="c1">T</span><span class="c1">E</span><span class="c1">C</span><span class="c2">H</span><span class="c2">S</span><span class="c3">O</span><span class="c3">M</span></h1>
     <p class="tag">Drive Innovation Forward</p>
     <p class="lead" style="margin:0 auto">TECHSOM waxay xal u keentaa dhibaatooyinka tiknoolajiyadeed ee deegaanada Soomaaliyeed.</p>
     <div class="chips-hero">{chips}</div>
