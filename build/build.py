@@ -76,7 +76,7 @@ a{color:inherit}
 .frame{min-height:100vh}
 .hdr{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;flex-wrap:wrap}
-.hdr img{height:50px;display:block}
+.hdr img{height:50px;display:block;background:#fff;border-radius:12px;padding:4px;box-shadow:0 6px 16px rgba(11,31,92,.18)}
 .hdr a.logo{display:block}
 nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:10px;flex:1;min-width:0}
 nav a{display:inline-block;padding:9px 20px;border-radius:999px;background:#fff;border:1.5px solid var(--navy);color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
@@ -426,6 +426,7 @@ def main():
     os.makedirs(os.path.join(DIST, "img"))
     for rel, src in ASSETS.items():
         shutil.copyfile(src, os.path.join(DIST, rel))
+    write(".nojekyll", "")
     write("style.css", CSS.strip() + "\n")
     write("index.html", index_page())
     write("services.html", services_page())
