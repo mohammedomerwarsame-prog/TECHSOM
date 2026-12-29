@@ -79,7 +79,7 @@ a{color:inherit}
 .hdr img{height:50px;display:block}
 .hdr a.logo{display:block}
 nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:10px;flex:1;min-width:0}
-nav a{display:inline-block;padding:9px 20px;border-radius:999px;background:#fff;border:1.5px solid var(--navy);color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+nav a{display:inline-block;padding:8px 16px;border-radius:999px;background:rgba(11,31,92,.08);border:none;color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
 nav a.on{background:var(--navy);color:#fff}
 nav a:hover{background:var(--navy);color:#fff}
 .cover{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:radial-gradient(circle at 15% 20%,rgba(214,20,122,.35),transparent 42%),radial-gradient(circle at 85% 85%,rgba(29,78,216,.6),transparent 48%),linear-gradient(135deg,#06133b 0%,#0b1f5c 55%,#14308a 100%);padding:90px 0}
