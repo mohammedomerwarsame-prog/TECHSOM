@@ -76,7 +76,7 @@ body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-s
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .frame{min-height:100vh}
-.hdr{background:linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.82)),url(img/cover_bg.jpg) center/cover no-repeat #fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.hdr{background:linear-gradient(rgba(228,236,255,.6),rgba(228,236,255,.6)),url(img/cover_bg.jpg) center/cover no-repeat #fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;flex-wrap:wrap}
 .hdr img{height:50px;display:block}
 .hdr a.logo{display:block}
