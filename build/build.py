@@ -82,17 +82,13 @@ nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:cent
 nav a{display:inline-block;padding:8px 16px;border-radius:999px;background:rgba(11,31,92,.08);border:none;color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
 nav a.on{background:var(--navy);color:#fff}
 nav a:hover{background:var(--navy);color:#fff}
-.cover{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:radial-gradient(circle at 15% 20%,rgba(214,20,122,.35),transparent 42%),radial-gradient(circle at 85% 85%,rgba(29,78,216,.6),transparent 48%),linear-gradient(135deg,#06133b 0%,#0b1f5c 55%,#14308a 100%);padding:90px 0}
-.cover .kicker{color:#ffd1e6}
-.hero-logo{width:150px;height:auto;background:#fff;border-radius:26px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.3);margin:0 auto 26px;display:block}
+.cover{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink);background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)),url(img/cover_bg.jpg) center/cover no-repeat #fff;padding:90px 0}
+.cover .kicker{color:var(--mag)}
 .chips-hero{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px auto 0;max-width:820px}
-.chips-hero span{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);font-size:15px;font-weight:600}
-.cover .btn{background:#fff;color:var(--navy)}
-.cover .btn2{background:transparent;color:#fff;border-color:#fff}
-.cover .btn2:hover{background:rgba(255,255,255,.12)}
+.chips-hero span{padding:8px 16px;border-radius:999px;background:rgba(11,31,92,.08);color:var(--navy);font-size:15px;font-weight:600}
 .kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--navy);margin:0}
-h1.hero{font-size:clamp(56px,10vw,96px);margin:14px 0 6px;font-weight:800;color:#fff;line-height:1;letter-spacing:.02em}
-.tag{font-size:22px;font-weight:600;color:#ff8cc6;margin:0 0 26px}
+h1.hero{font-size:clamp(56px,10vw,96px);margin:14px 0 6px;font-weight:800;color:var(--navy);line-height:1;letter-spacing:.02em}
+.tag{font-size:22px;font-weight:600;color:var(--mag);margin:0 0 26px}
 .muted{color:var(--muted)}
 .lead{max-width:640px;margin:0 auto 26px;font-size:18px}
 .svc-list{display:block;margin-top:10px;line-height:1.9}
@@ -214,19 +210,18 @@ def index_page():
     body = f"""
 <section class="cover">
   <div class="wrap">
-    <img class="hero-logo" src="img/logo.png" alt="TECHSOM">
     <p class="kicker">Website-ka Shirkadda</p>
     <h1 class="hero">TECHSOM</h1>
     <p class="tag">Drive Innovation Forward</p>
-    <p class="lead" style="color:#d6def5;margin:0 auto">TECHSOM waxay xal u keentaa dhibaatooyinka tiknoolajiyadeed ee deegaanada Soomaaliyeed.</p>
+    <p class="lead" style="margin:0 auto">TECHSOM waxay xal u keentaa dhibaatooyinka tiknoolajiyadeed ee deegaanada Soomaaliyeed.</p>
     <div class="chips-hero">{chips}</div>
-    <p class="slogan" style="color:#fff;font-size:20px;margin:24px 0 0;font-weight:700">TECHSOM ugu kaalay hufnaan, xal iyo adeeg hufan oo tiknoolajiyadeed.</p>
+    <p class="slogan" style="font-size:20px;margin:24px 0 0;font-weight:700">TECHSOM ugu kaalay hufnaan, xal iyo adeeg hufan oo tiknoolajiyadeed.</p>
     <div class="btns">
       <a class="btn" href="services.html">Adeegyadeena</a>
       <a class="btn2" href="contact.html">Nala soo xidhiidh</a>
       <a class="btn" href="#" data-download-link="pending">Download</a>
     </div>
-    <p class="stamp" style="color:#d6def5">Furitaanka: <strong style="color:#fff">2 Diseembar 2026</strong> · Jigjiga</p>
+    <p class="stamp">Furitaanka: <strong>2 Diseembar 2026</strong> · Jigjiga</p>
   </div>
 </section>
 <section style="padding:30px 0">
