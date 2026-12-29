@@ -16,6 +16,7 @@ ASSETS = {
     "img/cover_bg.jpg": "/home/claude/techsom/profile/img/cover_bg.jpg",
     "img/team-maxamed-cumar.png": "/mnt/user-data/uploads/918c809b-1000180318.png",
     "img/team-maxamed-barkad.jpg": "/mnt/user-data/uploads/830ce049-image.jpg",
+    "img/team-axmed-xasan.png": "/mnt/user-data/uploads/f2baf871-image.png",
 }
 
 SERVICES = [
@@ -62,7 +63,7 @@ FOUNDERS = [
     ("Maxamed Barkad Maxamed", "Accountant", "Accounting; 1 year", "img/team-maxamed-barkad.jpg"),
     ("Maxamuud Cali Faarax", "AI Automation Specialist", "AI automation; 1 year", None),
     ("Iid Aadan Nuux", "Computer Science student (final year)", "Computer Science; final year of university", None),
-    ("Axmed Xasan", "University Lecturer", "Veterinary medicine (Master's degree); teaching and professional work; 2 years and a half", None),
+    ("Axmed Xasan", "University Lecturer", "Veterinary medicine (Master's degree); teaching and professional work; 2 years and a half", "img/team-axmed-xasan.png"),
 ]
 
 CITIES = ["Boosaaso", "Garowe", "Hargeysa", "Muqdisho", "Jigjiga", "Dirir Dhaba"]
@@ -299,8 +300,8 @@ def about_page():
     <p class="muted center" style="max-width:700px;margin:0 auto 34px">Our goal is to bring simple technology services to the community, and to give training so people can use them and build their work with them.</p>
     <div class="card" style="max-width:720px;margin:0 auto 34px">{items}</div>
     <div class="card" style="max-width:720px;margin:0 auto">
-      <p><strong>Telefoon:</strong> [Lambarka]</p>
-      <p><strong>Email:</strong> [Emailka]</p>
+      <p><strong>Telefoon / WhatsApp:</strong> +251 952 054 850</p>
+      <p><strong>Email:</strong> somtechinnovative@gmail.com</p>
       <p style="margin:0"><strong>Websaydh:</strong> [Websaydhka]</p>
     </div>
   </div>
@@ -382,8 +383,8 @@ def training_page():
 def contact_page():
     social = "".join(
         f'<a class="btn2" href="#" data-social-link="pending">{name}</a>'
-        for name in ["TikTok", "Facebook", "Telegram", "WhatsApp"]
-    )
+        for name in ["TikTok", "Facebook", "Telegram"]
+    ) + '<a class="btn2" href="https://wa.me/251952054850" target="_blank" rel="noopener">WhatsApp</a>'
     body = f"""
 <section class="sec dark">
   <div class="wrap">
@@ -394,8 +395,8 @@ def contact_page():
     </div>
     <div class="grid2">
       <div class="card" style="padding:36px">
-        <p><strong>Telefoon:</strong> [Lambarka]</p>
-        <p><strong>Email:</strong> [Emailka]</p>
+        <p><strong>Telefoon / WhatsApp:</strong> +251 952 054 850</p>
+        <p><strong>Email:</strong> <a href="mailto:somtechinnovative@gmail.com">somtechinnovative@gmail.com</a></p>
         <p><strong>Websaydh:</strong> [Websaydhka]</p>
         <p style="margin:0"><strong>Goobaha:</strong> {esc(', '.join(CITIES))}</p>
       </div>
