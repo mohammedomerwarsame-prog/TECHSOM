@@ -63,7 +63,7 @@ FOUNDERS = [
     ("Maxamed Cumar Warsame", "GIS Specialist", "Software development and GIS (Geographical Information Systems); 1 year", "img/team-maxamed-cumar.png"),
     ("Maxamed Barkad Maxamed", "Accountant", "Accounting; 1 year", "img/team-maxamed-barkad.jpg"),
     ("Maxamuud Cali Faarax", "AI Automation Specialist", "AI automation; 1 year", "img/team-maxamuud-cali.jpg"),
-    ("Iid Aadan Nuux", "Computer Science student (final year)", "Computer Science; final year of university", None),
+    ("Iid Aadan Nuux", "Computer Science student (final year)", "Software development; 1 year", None),
     ("Axmed Xasan", "University Lecturer", "Veterinary medicine (Master's degree); teaching and professional work; 2 years and a half", "img/team-axmed-xasan.png"),
 ]
 
