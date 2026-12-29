@@ -3,7 +3,7 @@
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.frame{border:2px solid var(--navy);outline:1px solid var(--mag);outline-offset:6px;margin:14px;min-height:calc(100vh - 28px)}
+.frame{min-height:100vh}
 .hdr{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;flex-wrap:wrap}
 .hdr img{height:50px;display:block}
@@ -63,7 +63,6 @@ footer{background:#06133b;color:#aeb9d6;padding:28px 0;text-align:center;font-si
 footer a{color:#fff}
 @media (max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}}
 @media (max-width:600px){
-  .frame{margin:8px;outline-offset:4px}
   .hdr img{height:40px}
   .hdr a.logo:last-of-type{display:none}
   nav a{padding:8px 12px;font-size:14px}
