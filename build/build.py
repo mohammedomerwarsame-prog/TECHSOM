@@ -111,6 +111,8 @@ h2{font-size:clamp(28px,4vw,38px);color:var(--navy);margin:14px 0 10px;line-heig
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.team-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.team-grid .card{flex:0 1 300px;max-width:100%}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(11,31,92,.07);transition:transform .25s,box-shadow .25s,border-color .25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,31,92,.14);border-color:#c7d6fb}
 a.card{display:block;color:inherit;text-decoration:none}
@@ -332,7 +334,7 @@ def team_page():
       <h2>Asaasayaasha shirkadda</h2>
       <p class="muted">Shan xubnood oo khibrad kala duwan leh, oo wada shaqeeya si ay bulshada u caawiyaan.</p>
     </div>
-    <div class="grid3">{''.join(cards)}</div>
+    <div class="team-grid">{''.join(cards)}</div>
   </div>
 </section>
 """
