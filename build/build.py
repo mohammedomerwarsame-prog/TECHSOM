@@ -17,6 +17,7 @@ ASSETS = {
     "img/team-maxamed-cumar.png": "/mnt/user-data/uploads/918c809b-1000180318.png",
     "img/team-maxamed-barkad.jpg": "/mnt/user-data/uploads/830ce049-image.jpg",
     "img/team-axmed-xasan.png": "/mnt/user-data/uploads/f2baf871-image.png",
+    "img/team-maxamuud-cali.jpg": "/home/claude/techsom/website/team-maxamuud.jpg",
 }
 
 SERVICES = [
@@ -61,7 +62,7 @@ TRAINING = [
 FOUNDERS = [
     ("Maxamed Cumar Warsame", "GIS Specialist", "Software development and GIS (Geographical Information Systems); 1 year", "img/team-maxamed-cumar.png"),
     ("Maxamed Barkad Maxamed", "Accountant", "Accounting; 1 year", "img/team-maxamed-barkad.jpg"),
-    ("Maxamuud Cali Faarax", "AI Automation Specialist", "AI automation; 1 year", None),
+    ("Maxamuud Cali Faarax", "AI Automation Specialist", "AI automation; 1 year", "img/team-maxamuud-cali.jpg"),
     ("Iid Aadan Nuux", "Computer Science student (final year)", "Computer Science; final year of university", None),
     ("Axmed Xasan", "University Lecturer", "Veterinary medicine (Master's degree); teaching and professional work; 2 years and a half", "img/team-axmed-xasan.png"),
 ]
