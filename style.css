@@ -8,7 +8,7 @@ a{color:inherit}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;flex-wrap:wrap}
 .hdr img{height:50px;display:block}
 .hdr a.logo{display:block}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px}
 nav a{display:inline-block;padding:9px 18px;border-radius:10px;background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 6px 16px rgba(29,78,216,.25)}
 nav a.on{background:linear-gradient(135deg,var(--mag),#7c3aed)}
 nav a:hover{box-shadow:0 10px 22px rgba(214,20,122,.35)}
