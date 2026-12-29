@@ -153,6 +153,7 @@ footer a{color:#fff}
 """
 
 NAV = [
+    ("index.html", "Home", "home"),
     ("services.html", "Services", "services"),
     ("training.html", "Training", "training"),
     ("customers.html", "Customers", "customers"),
