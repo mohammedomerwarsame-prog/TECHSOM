@@ -84,7 +84,7 @@ nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:cent
 nav a{display:inline-block;padding:8px 16px;border-radius:999px;background:rgba(11,31,92,.08);border:none;color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
 nav a.on{background:var(--navy);color:#fff}
 nav a:hover{background:var(--navy);color:#fff}
-.cover{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink);background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)),url(img/cover_bg.jpg) center/cover no-repeat #fff;padding:90px 0}
+.cover{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink);background:linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),url(img/cover_bg.jpg) center/cover no-repeat #fff;padding:90px 0}
 .cover .kicker{color:var(--mag)}
 .chips-hero{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px auto 0;max-width:820px}
 .chips-hero span{padding:8px 16px;border-radius:999px;background:rgba(11,31,92,.08);color:var(--navy);font-size:15px;font-weight:600}
