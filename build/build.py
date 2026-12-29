@@ -191,7 +191,7 @@ def page(title, active, body):
   </div>
 </header>
 {body}
-<footer><div class="wrap">TECHSOM · Drive Innovation Forward</div></footer>
+<footer><div class="wrap">TECHSOM · FIKIR, HAL-ABUUR IYO WAXSOOSAAR</div></footer>
 </div>
 </body>
 </html>
@@ -218,7 +218,7 @@ def index_page():
   <div class="wrap">
     <p class="kicker">Website-ka Shirkadda</p>
     <h1 class="hero"><span style="color:#1d4ed8">T</span><span style="color:#1d4ed8">E</span><span style="color:#1d4ed8">C</span><span style="color:#d6147a">H</span><span style="color:#d6147a">S</span><span style="color:#ffffff;-webkit-text-stroke:.025em #0b1f5c;paint-order:stroke fill">O</span><span style="color:#ffffff;-webkit-text-stroke:.025em #0b1f5c;paint-order:stroke fill">M</span></h1>
-    <p class="tag">Drive Innovation Forward</p>
+    <p class="tag">FIKIR, HAL-ABUUR IYO WAXSOOSAAR</p>
     <p class="lead" style="margin:0 auto">TECHSOM waxay xal u keentaa dhibaatooyinka tiknoolajiyadeed ee deegaanada Soomaaliyeed.</p>
     <div class="chips-hero">{chips}</div>
     <p class="slogan" style="font-size:20px;margin:24px 0 0;font-weight:700">TECHSOM ugu kaalay hufnaan, xal iyo adeeg hufan oo tiknoolajiyadeed.</p>
