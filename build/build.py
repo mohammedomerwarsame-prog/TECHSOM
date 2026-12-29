@@ -226,7 +226,7 @@ def index_page():
       <a class="btn2" href="contact.html">Nala soo xidhiidh</a>
       <a class="btn" href="#" data-download-link="pending">Download</a>
     </div>
-    <p class="stamp">Furitaanka: <strong>2 Diseembar 2026</strong> · Jigjiga</p>
+    <p class="stamp">Furitaanka: <strong>Juun 2026</strong> · Jigjiga</p>
   </div>
 </section>
 <section style="padding:30px 0">
