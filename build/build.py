@@ -72,7 +72,7 @@ CITIES = ["Boosaaso", "Garowe", "Hargeysa", "Muqdisho", "Jigjiga", "Dirir Dhaba"
 CSS = """
 :root{--navy:#0b1f5c;--blue:#1d4ed8;--mag:#d6147a;--ink:#1f2a44;--muted:#5b6785;--line:#e3e9f6;--bg:#f6f8fd}
 *{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#f1f5ff;line-height:1.6}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .frame{min-height:100vh}
