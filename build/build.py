@@ -226,7 +226,7 @@ def index_page():
     <div class="btns">
       <a class="btn" href="services.html">Adeegyadeena</a>
       <a class="btn2" href="contact.html">Nala soo xidhiidh</a>
-      <a class="btn" href="#" data-download-link="pending">Download</a>
+      <a class="btn" href="https://app.somalistudio.haqabtire48.com/haqabtire.apk" target="_blank" rel="noopener">Download</a>
     </div>
     <p class="stamp">Furitaanka: <strong>Juun 2026</strong> · Jigjiga</p>
   </div>
@@ -266,6 +266,13 @@ def services_page():
     return page("Adeegyada", "services", body)
 
 
+SERVICE_LINKS = {
+    "studio": [("Booka Somali Studio", "https://somalistudio.haqabtire48.com/")],
+    "rental": [("Soo deji app-ka (APK)", "https://app.somalistudio.haqabtire48.com/haqabtire.apk")],
+    "lesson": [("Furo Macalinkaal (Telegram)", "https://t.me/somalilessonplannerbot")],
+    "arday": [("Furo Arday Caawiye (Telegram)", "https://t.me/somali_exam_bot?start=ref_5406189126")],
+}
+
 def service_page(s):
     badge = f'<div class="badge">{esc(s["badge"])}</div>' if s["badge"] else ""
     extra = f'<p class="muted" style="margin-top:14px;border-top:1px solid var(--line);padding-top:16px">{esc(s["extra"])}</p>' if s["extra"] else ""
@@ -279,6 +286,7 @@ def service_page(s):
       <h2 style="margin-top:4px">{esc(s['title'])}</h2>
       <p style="font-size:18px">{esc(s['desc'])}</p>
       {extra}
+      {''.join(f'<p style="margin-top:14px"><a class="btn" href="{u}" target="_blank" rel="noopener">{esc(t)}</a></p>' for t,u in SERVICE_LINKS.get(s['key'], []))}
     </div>
     <div class="center" style="margin-top:28px"><a class="btn" href="contact.html">Nala soo xidhiidh</a></div>
   </div>
